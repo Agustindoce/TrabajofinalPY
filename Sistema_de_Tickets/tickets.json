@@ -1,0 +1,30 @@
+{
+    "2458": {
+        "nombre": "elver",
+        "apellido": "galarga",
+        "sector": "yt21",
+        "asunto": "llamado",
+        "problema": "llamo el jefe"
+    },
+    "2956": {
+        "nombre": "beto",
+        "apellido": "casela",
+        "sector": "informatica",
+        "asunto": "silla",
+        "problema": "se rompio la silla de beto"
+    },
+    "9669": {
+        "nombre": "carlitos",
+        "apellido": "bala",
+        "sector": "f234",
+        "asunto": "sal",
+        "problema": "que gusto tiene la sal?"
+    },
+    "7551": {
+        "nombre": "carlo",
+        "apellido": "teve",
+        "sector": "boca",
+        "asunto": "boca",
+        "problema": "7ma"
+    }
+}
